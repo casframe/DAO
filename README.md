@@ -1,11 +1,36 @@
-## 👁‍🗨 構文が響いた方へ
-この宇宙構文に感応した場合、以下からささやかな次元支援が可能です。
-[🪙 Support Me](https://buymeacoffee.com/casmikka11)
+# DAO
 
-🔗 詳しい支払い・販売ポリシーはこちら → 
-[Payment & Sales Information](Payment&SalesInformation.md)
+[CASFRAME](https://casfra.me/) · [Syntax Index / 構文総合目次](https://github.com/casframe/syntax-index)
 
----
+## Overview / 概要
+
+DAO・ZPEを軸に、社会制度、経済、環境、種間協調、ケアとサービスの構想を構文としてまとめたリポジトリです。
+
+Conceptual designs for decentralized social systems, economy, environment, services and interspecies cooperation.
+
+## Status / 資料の位置づけ
+
+**社会・環境・制度設計の構想 / Social & environmental design concepts**
+
+既存の設計テンプレート・比較表は原文として保持します。制度・技術・動物に関する記述は構想段階の資料として扱い、稼働や安全性を保証するものではありません。
+
+## Main documents / 主な資料
+
+- [DAO・ZPE構造概要](DAO%E3%83%BBZPE%20Structure%20Summary.md)
+- [GovDAO](README_GovDAO_v1.0.md)
+- [DAO Concierge](DAO_Concierge_Spec_v1.0.md)
+- [EDEN Water Protocol](EDEN%20Water%20Protocol%20v0.1.md)
+- [EDEN Weather-Adaptive Protocol](EDEN%20Weather-Adaptive%20Protocol%20v0.2.md)
+- [Protocol for Interbeing](Protocol_for_Interbeing.md)
+
+## Related projects / 関連構文
+
+- [zpe-design](https://github.com/casframe/zpe-design)
+- [NewJerusalem-device](https://github.com/casframe/NewJerusalem-device)
+- [Demi_structure](https://github.com/casframe/Demi_structure)
+- [timeline](https://github.com/casframe/timeline)
+
+## Original notes / 原文・既存方針
 
 # DAO
 # [main theme name] (.md format)
